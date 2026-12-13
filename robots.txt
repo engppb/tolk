@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Nenhum conteúdo privado neste site.
